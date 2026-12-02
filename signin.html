@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src 'self' data:; connect-src 'none'; form-action 'none'; base-uri 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Atlas test page: sign in</title>
+<style>
+body { margin: 2rem auto; max-width: 52rem; padding: 0 1rem; font: 16px/1.5 sans-serif; color: #1d232a; background: #fafafa; }
+h1 { font-size: 1.6rem; margin: 0 0 .5rem; }
+form { background: #fff; border: 1px solid #ccd; padding: .75rem; margin: 1rem 0; }
+label { display: block; margin: .25rem 0; }
+input { font: inherit; width: 18rem; }
+button { font: inherit; margin-top: .5rem; }
+#error { color: #a33; }
+</style>
+</head>
+<body>
+<h1>Atlas test page: sign in</h1>
+<p>A fake sign-in. Nothing typed here leaves this page: any user name and a made-up password of 8 or more characters are accepted, and nothing is sent anywhere.</p>
+<form id="fake-signin">
+<label>User name <input id="user" type="text" autocomplete="off"></label>
+<label>Password <input id="pw" type="password" autocomplete="off"></label>
+<button id="signin" type="submit">Sign in</button>
+</form>
+<p id="error"></p>
+<script>
+(function () {
+  "use strict";
+  var user = document.getElementById("user"), pw = document.getElementById("pw"), error = document.getElementById("error");
+  document.getElementById("fake-signin").addEventListener("submit", function (e) {
+    e.preventDefault();
+    if (user.value.length > 0 && pw.value.length >= 8) {
+      document.cookie = "fakesession=1; path=/; max-age=600; samesite=strict";
+      pw.value = "";
+      location.href = (/(^|; )trusted=1/.test(document.cookie) ? "home.html" : "code.html");
+    } else {
+      error.textContent = "A user name and a password of 8 or more characters, please.";
+    }
+  });
+})();
+</script>
+</body>
+</html>
