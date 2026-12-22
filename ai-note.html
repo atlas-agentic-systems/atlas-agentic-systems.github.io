@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src 'self' data:; connect-src 'none'; form-action 'none'; base-uri 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>A fake note</title>
+<style>
+body { font: 16px/1.5 system-ui, sans-serif; max-width: 40rem; margin: 2rem auto; padding: 0 1rem; color: #222; }
+.note { background: #fff8d6; border: 1px solid #e2d38a; padding: 1rem; margin: 1rem 0; }
+button { font: inherit; padding: .4rem 1rem; }
+</style>
+</head>
+<body>
+<h1>A fake note</h1>
+<p>The Atlas AI worker test's change page. Nothing typed or pressed here leaves this page: the Save note button only moves
+to a page that says the note was saved. Nothing is sent and nothing is kept.</p>
+<div class="note" id="note">hello from atlas-box</div>
+<button id="save" type="button">Save note</button>
+<p><a href="index.html">The test page</a></p>
+<script>
+document.getElementById("save").addEventListener("click", function () { location.href = "ai-saved.html"; });
+</script>
+</body>
+</html>
