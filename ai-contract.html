@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src 'none'; form-action 'none'; base-uri 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Atlas test purchase agreement (FAKE)</title>
+<style>
+body { font: 14px/1.4 system-ui, sans-serif; margin: 0 auto; max-width: 1840px; padding: .5rem 1rem; color: #1b1d22; background: #fff; }
+header { display: flex; justify-content: space-between; align-items: baseline; border-bottom: 2px solid #333; margin-bottom: .4rem; }
+header h1 { font-size: 1.15rem; margin: .2rem 0; }
+.fake { color: #a3261d; font-weight: 700; }
+h2 { font-size: 1.05rem; margin: .3rem 0; }
+p { margin: .25rem 0; }
+.grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: .35rem 1.2rem; margin: .5rem 0; }
+.f { display: block; }
+.f input[type=text], .f textarea { display: block; width: 95%; font: inherit; padding: .15rem; }
+.f textarea { height: 2.2rem; }
+fieldset { border: 1px solid #bbb; padding: .1rem .4rem; margin: 0; }
+legend { font-size: .95em; }
+.ini { background: #f3f3f3; }
+nav { margin-top: .5rem; border-top: 1px solid #999; padding-top: .4rem; }
+button { font: inherit; padding: .3rem 1rem; margin-right: .5rem; }
+#note { color: #555; }
+</style>
+</head>
+<body>
+<header><h1>Atlas Test Purchase Agreement <span class="fake">FAKE, for testing only</span></h1><span id="pageno">Page 1 of 12</span></header>
+<p class="fake">A made-up form for testing Atlas's AI worker: made-up people, a made-up property. It sends nothing and collects nothing; whatever is typed stays on this screen.</p>
+<section class="page" id="page-1">
+<h2>1. Offer and parties</h2>
+<p>This is a fake purchase agreement made for testing Atlas&#x27;s AI worker. It looks like a residential purchase agreement in size and shape only; its words are its own and nothing in it binds anyone. The people, the property and every number on these pages are made up.</p>
+<p>The Buyer named below offers to buy the property described on page 2 on the terms of these twelve pages. The date of this offer is the date the Buyer writes below. Each party may be one or more people; a trust or a company buys through the person who manages it. Write names the way they should appear on the deed.</p>
+<div class="grid">
+<label class="f">Date of this offer <input id="p1_offer_date" type="text" autocomplete="off"></label>
+<label class="f">Buyer 1 full name <input id="p1_buyer1_name" type="text" autocomplete="off"></label>
+<label class="f">Buyer 2 full name <input id="p1_buyer2_name" type="text" autocomplete="off"></label>
+<label class="f">Buyer 3 full name <input id="p1_buyer3_name" type="text" autocomplete="off"></label>
+<label class="f">Title to be held as <input id="p1_buyer_vesting" type="text" autocomplete="off"></label>
+<label class="f">Buyer email <input id="p1_buyer_email" type="text" autocomplete="off"></label>
+<label class="f">Buyer phone <input id="p1_buyer_phone" type="text" autocomplete="off"></label>
+<label class="f"><input id="p1_buyer_trust" type="checkbox"> Buyer is a trust or a company</label>
+<label class="f">Trust or company name <input id="p1_entity_name" type="text" autocomplete="off"></label>
+<label class="f">Seller 1 full name <input id="p1_seller1_name" type="text" autocomplete="off"></label>
+<label class="f">Seller 2 full name <input id="p1_seller2_name" type="text" autocomplete="off"></label>
+<label class="f">Seller phone <input id="p1_seller_phone" type="text" autocomplete="off"></label>
+<label class="f ini">Buyer's initials <input id="p1_initials" type="text" maxlength="4" autocomplete="off"></label>
+</div>
+<nav><button type="button" class="next">Next</button></nav>
+</section>
+<section class="page" id="page-2" hidden>
+<h2>2. The property</h2>
+<p>The property is the land and the home described here, with everything attached to it and the items listed as included. Items not attached and not listed stay with the Seller. The legal description in the title report controls if it differs from the lines below.</p>
+<p>The Buyer relies on the Buyer&#x27;s own look at the property and on the reports listed on page 6, not on the size of the lot or the home as written here.</p>
+<div class="grid">
+<label class="f">Street address <input id="p2_prop_address" type="text" autocomplete="off"></label>
+<label class="f">Unit number <input id="p2_prop_unit" type="text" autocomplete="off"></label>
+<label class="f">City <input id="p2_prop_city" type="text" autocomplete="off"></label>
+<label class="f">County <input id="p2_prop_county" type="text" autocomplete="off"></label>
+<label class="f">ZIP code <input id="p2_prop_zip" type="text" autocomplete="off"></label>
+<label class="f">Assessor&#x27;s parcel number (APN) <input id="p2_prop_apn" type="text" autocomplete="off"></label>
+<fieldset class="f"><legend>Property type</legend><label><input type="radio" name="p2_prop_type" value="single-family" aria-label="Property type: single-family"> single-family</label> <label><input type="radio" name="p2_prop_type" value="condominium" aria-label="Property type: condominium"> condominium</label> <label><input type="radio" name="p2_prop_type" value="townhouse" aria-label="Property type: townhouse"> townhouse</label> <label><input type="radio" name="p2_prop_type" value="two to four units" aria-label="Property type: two to four units"> two to four units</label></fieldset>
+<label class="f">Number of homes on the lot <input id="p2_prop_units" type="text" autocomplete="off"></label>
+<label class="f">Year built <input id="p2_prop_year" type="text" autocomplete="off"></label>
+<label class="f">Lot and tract <input id="p2_prop_lot" type="text" autocomplete="off"></label>
+<label class="f">Items included in the sale <textarea id="p2_items_included" rows="2"></textarea></label>
+<label class="f">Items not included <input id="p2_items_excluded" type="text" autocomplete="off"></label>
+<label class="f">Seller agrees to credit Buyer at closing ($) <input id="p2_seller_credit" type="text" autocomplete="off"></label>
+<label class="f ini">Buyer's initials <input id="p2_initials" type="text" maxlength="4" autocomplete="off"></label>
+</div>
+<nav><button type="button" class="back">Back</button><button type="button" class="next">Next</button></nav>
+</section>
+<section class="page" id="page-3" hidden>
+<h2>3. Price and deposit</h2>
+<p>The purchase price is paid in money of the United States: the deposit, the down payment and the loans on page 4. The deposit goes to the escrow holder named on page 5 within the number of business days written below, counted from the day both parties have agreed to this offer.</p>
+<p>If the Buyer adds to the deposit later, the added amount goes to the same escrow holder. Proof of the Buyer&#x27;s funds, if attached, is a recent bank or brokerage statement.</p>
+<div class="grid">
+<label class="f">Purchase price ($) <input id="p3_price" type="text" autocomplete="off"></label>
+<label class="f">Initial deposit ($) <input id="p3_deposit_initial" type="text" autocomplete="off"></label>
+<label class="f">Initial deposit delivered within (business days) <input id="p3_deposit_days" type="text" autocomplete="off"></label>
+<fieldset class="f"><legend>Deposit method</legend><label><input type="radio" name="p3_deposit_method" value="wire" aria-label="Deposit method: wire"> wire</label> <label><input type="radio" name="p3_deposit_method" value="cashier&#x27;s check" aria-label="Deposit method: cashier&#x27;s check"> cashier&#x27;s check</label> <label><input type="radio" name="p3_deposit_method" value="personal check" aria-label="Deposit method: personal check"> personal check</label></fieldset>
+<label class="f">Increased deposit ($) <input id="p3_deposit_more" type="text" autocomplete="off"></label>
+<label class="f">Increased deposit delivered within (days) <input id="p3_deposit_more_days" type="text" autocomplete="off"></label>
+<label class="f">Down payment, the deposit included ($) <input id="p3_down_payment" type="text" autocomplete="off"></label>
+<label class="f">Balance of the down payment ($) <input id="p3_down_balance" type="text" autocomplete="off"></label>
+<label class="f"><input id="p3_appraisal_pay" type="checkbox"> Buyer to pay for the appraisal</label>
+<label class="f"><input id="p3_all_cash" type="checkbox"> All-cash offer</label>
+<label class="f"><input id="p3_proof_funds" type="checkbox"> Proof of funds attached</label>
+<label class="f ini">Buyer's initials <input id="p3_initials" type="text" maxlength="4" autocomplete="off"></label>
+</div>
+<nav><button type="button" class="back">Back</button><button type="button" class="next">Next</button></nav>
+</section>
+<section class="page" id="page-4" hidden>
+<h2>4. Financing</h2>
+<p>The Buyer&#x27;s loans are named below. The Buyer applies for them within five days and tells the Seller if a lender says no. If the loan is not approved within the loan contingency, the Buyer may cancel and the deposit goes back to the Buyer, unless the Buyer has removed that contingency in writing.</p>
+<p>A prequalification letter, if attached, comes from the lender named here. The rate is the highest the Buyer must take.</p>
+<div class="grid">
+<fieldset class="f"><legend>Financing</legend><label><input type="radio" name="p4_financing" value="conventional" aria-label="Financing: conventional"> conventional</label> <label><input type="radio" name="p4_financing" value="FHA" aria-label="Financing: FHA"> FHA</label> <label><input type="radio" name="p4_financing" value="VA" aria-label="Financing: VA"> VA</label> <label><input type="radio" name="p4_financing" value="seller financing" aria-label="Financing: seller financing"> seller financing</label> <label><input type="radio" name="p4_financing" value="cash" aria-label="Financing: cash"> cash</label></fieldset>
+<label class="f">First loan amount ($) <input id="p4_loan1_amount" type="text" autocomplete="off"></label>
+<label class="f">First loan interest rate, not more than (%) <input id="p4_loan1_rate" type="text" autocomplete="off"></label>
+<label class="f">First loan term (years) <input id="p4_loan1_term" type="text" autocomplete="off"></label>
+<fieldset class="f"><legend>First loan rate type</legend><label><input type="radio" name="p4_loan1_type" value="fixed" aria-label="First loan rate type: fixed"> fixed</label> <label><input type="radio" name="p4_loan1_type" value="adjustable" aria-label="First loan rate type: adjustable"> adjustable</label></fieldset>
+<label class="f">Second loan amount ($) <input id="p4_loan2_amount" type="text" autocomplete="off"></label>
+<label class="f">Second loan interest rate (%) <input id="p4_loan2_rate" type="text" autocomplete="off"></label>
+<label class="f"><input id="p4_prequal" type="checkbox"> Prequalification letter attached</label>
+<label class="f">Loan contingency (days) <input id="p4_loan_days" type="text" autocomplete="off"></label>
+<label class="f"><input id="p4_no_loan_contingency" type="checkbox"> No loan contingency</label>
+<label class="f">Lender name <input id="p4_lender" type="text" autocomplete="off"></label>
+<label class="f">Escrow instructions accepted by (escrow officer) <input id="p4_escrow_accepted_by" type="text" autocomplete="off"></label>
+<label class="f ini">Buyer's initials <input id="p4_initials" type="text" maxlength="4" autocomplete="off"></label>
+</div>
+<nav><button type="button" class="back">Back</button><button type="button" class="next">Next</button></nav>
+</section>
+<section class="page" id="page-5" hidden>
+<h2>5. Escrow and closing</h2>
+<p>Escrow opens with the escrow holder named below within three business days. The parties give the escrow holder the papers it needs and pay its fees as chosen below. Escrow closes on the day written here, or the number of days after both parties have agreed to this offer.</p>
+<p>The Buyer takes possession as chosen below. Title comes through the title company named here, free of liens except those the Buyer has seen in the title report.</p>
+<div class="grid">
+<label class="f">Escrow holder <input id="p5_escrow_holder" type="text" autocomplete="off"></label>
+<label class="f">Escrow number <input id="p5_escrow_number" type="text" autocomplete="off"></label>
+<label class="f">Close of escrow (days after both parties say yes) <input id="p5_close_days" type="text" autocomplete="off"></label>
+<label class="f">Or close of escrow on this date <input id="p5_close_date" type="text" autocomplete="off"></label>
+<fieldset class="f"><legend>Possession</legend><label><input type="radio" name="p5_possession" value="at close of escrow" aria-label="Possession: at close of escrow"> at close of escrow</label> <label><input type="radio" name="p5_possession" value="days after close" aria-label="Possession: days after close"> days after close</label> <label><input type="radio" name="p5_possession" value="tenant stays" aria-label="Possession: tenant stays"> tenant stays</label></fieldset>
+<label class="f">Days after close for possession <input id="p5_possession_days" type="text" autocomplete="off"></label>
+<label class="f">Title company <input id="p5_title_company" type="text" autocomplete="off"></label>
+<label class="f"><input id="p5_nhd_pay" type="checkbox"> Seller shall pay for the natural hazard disclosure report</label>
+<fieldset class="f"><legend>Escrow fee paid by</legend><label><input type="radio" name="p5_escrow_fee" value="Buyer" aria-label="Escrow fee paid by: Buyer"> Buyer</label> <label><input type="radio" name="p5_escrow_fee" value="Seller" aria-label="Escrow fee paid by: Seller"> Seller</label> <label><input type="radio" name="p5_escrow_fee" value="each side its own" aria-label="Escrow fee paid by: each side its own"> each side its own</label></fieldset>
+<fieldset class="f"><legend>Title policy paid by</legend><label><input type="radio" name="p5_title_policy" value="Buyer" aria-label="Title policy paid by: Buyer"> Buyer</label> <label><input type="radio" name="p5_title_policy" value="Seller" aria-label="Title policy paid by: Seller"> Seller</label></fieldset>
+<fieldset class="f"><legend>County transfer tax paid by</legend><label><input type="radio" name="p5_county_tax" value="Buyer" aria-label="County transfer tax paid by: Buyer"> Buyer</label> <label><input type="radio" name="p5_county_tax" value="Seller" aria-label="County transfer tax paid by: Seller"> Seller</label></fieldset>
+<label class="f">City transfer tax notes <input id="p5_city_tax_notes" type="text" autocomplete="off"></label>
+<label class="f ini">Buyer's initials <input id="p5_initials" type="text" maxlength="4" autocomplete="off"></label>
+</div>
+<nav><button type="button" class="back">Back</button><button type="button" class="next">Next</button></nav>
+</section>
+<section class="page" id="page-6" hidden>
+<h2>6. Contingencies</h2>
+<p>Each contingency below gives the Buyer the number of days written to check one thing and to cancel if it is not right. The days count from the agreement date. A contingency the Buyer does not remove in writing in time lets the Seller ask the Buyer to act.</p>
+<p>The Seller delivers the reports and disclosures within the days written below. The Buyer reviews them and returns the disclosure forms within the days written.</p>
+<div class="grid">
+<label class="f">Appraisal contingency (days) <input id="p6_appraisal_days" type="text" autocomplete="off"></label>
+<label class="f">Investigation contingency (days) <input id="p6_investigation_days" type="text" autocomplete="off"></label>
+<label class="f">Days for Buyer to sign and return disclosures <input id="p6_disclosure_days" type="text" autocomplete="off"></label>
+<label class="f">HOA documents review (days) <input id="p6_hoa_days" type="text" autocomplete="off"></label>
+<label class="f">Insurance review (days) <input id="p6_insurance_days" type="text" autocomplete="off"></label>
+<label class="f">Title report review (days) <input id="p6_title_review_days" type="text" autocomplete="off"></label>
+<label class="f">Seller delivers reports within (days) <input id="p6_seller_reports_days" type="text" autocomplete="off"></label>
+<label class="f"><input id="p6_sale_contingency" type="checkbox"> Offer depends on the sale of Buyer&#x27;s home</label>
+<label class="f">Address of Buyer&#x27;s home for sale <input id="p6_buyer_home_address" type="text" autocomplete="off"></label>
+<label class="f"><input id="p6_appraisal_removed" type="checkbox"> No appraisal contingency</label>
+<label class="f"><input id="p6_investigation_removed" type="checkbox"> No investigation contingency</label>
+<label class="f ini">Buyer's initials <input id="p6_initials" type="text" maxlength="4" autocomplete="off"></label>
+</div>
+<nav><button type="button" class="back">Back</button><button type="button" class="next">Next</button></nav>
+</section>
+<section class="page" id="page-7" hidden>
+<h2>7. Who covers which costs</h2>
+<p>Each line below says which party covers a cost. A cost not named here is shared as is usual in the county where the property is. A home warranty, if chosen, is bought from the company named and costs no more than the amount written.</p>
+<p>Smoke and carbon monoxide alarms and the water heater strapping must meet the law at close of escrow; the party named below covers them.</p>
+<div class="grid">
+<fieldset class="f"><legend>Home warranty paid by</legend><label><input type="radio" name="p7_warranty_by" value="Buyer" aria-label="Home warranty paid by: Buyer"> Buyer</label> <label><input type="radio" name="p7_warranty_by" value="Seller" aria-label="Home warranty paid by: Seller"> Seller</label> <label><input type="radio" name="p7_warranty_by" value="no warranty" aria-label="Home warranty paid by: no warranty"> no warranty</label></fieldset>
+<label class="f">Home warranty company <input id="p7_warranty_company" type="text" autocomplete="off"></label>
+<label class="f">Home warranty, cost not more than ($) <input id="p7_warranty_max" type="text" autocomplete="off"></label>
+<fieldset class="f"><legend>Smoke and CO alarms paid by</legend><label><input type="radio" name="p7_alarms_by" value="Buyer" aria-label="Smoke and CO alarms paid by: Buyer"> Buyer</label> <label><input type="radio" name="p7_alarms_by" value="Seller" aria-label="Smoke and CO alarms paid by: Seller"> Seller</label></fieldset>
+<fieldset class="f"><legend>Water heater strapping paid by</legend><label><input type="radio" name="p7_water_heater_by" value="Buyer" aria-label="Water heater strapping paid by: Buyer"> Buyer</label> <label><input type="radio" name="p7_water_heater_by" value="Seller" aria-label="Water heater strapping paid by: Seller"> Seller</label></fieldset>
+<fieldset class="f"><legend>Septic inspection paid by</legend><label><input type="radio" name="p7_septic_by" value="Buyer" aria-label="Septic inspection paid by: Buyer"> Buyer</label> <label><input type="radio" name="p7_septic_by" value="Seller" aria-label="Septic inspection paid by: Seller"> Seller</label> <label><input type="radio" name="p7_septic_by" value="not applicable" aria-label="Septic inspection paid by: not applicable"> not applicable</label></fieldset>
+<fieldset class="f"><legend>Well test paid by</legend><label><input type="radio" name="p7_well_by" value="Buyer" aria-label="Well test paid by: Buyer"> Buyer</label> <label><input type="radio" name="p7_well_by" value="Seller" aria-label="Well test paid by: Seller"> Seller</label> <label><input type="radio" name="p7_well_by" value="not applicable" aria-label="Well test paid by: not applicable"> not applicable</label></fieldset>
+<label class="f">Retrofit notes <input id="p7_retrofit_notes" type="text" autocomplete="off"></label>
+<fieldset class="f"><legend>HOA transfer fee paid by</legend><label><input type="radio" name="p7_hoa_transfer_by" value="Buyer" aria-label="HOA transfer fee paid by: Buyer"> Buyer</label> <label><input type="radio" name="p7_hoa_transfer_by" value="Seller" aria-label="HOA transfer fee paid by: Seller"> Seller</label></fieldset>
+<fieldset class="f"><legend>HOA documents fee paid by</legend><label><input type="radio" name="p7_hoa_docs_by" value="Buyer" aria-label="HOA documents fee paid by: Buyer"> Buyer</label> <label><input type="radio" name="p7_hoa_docs_by" value="Seller" aria-label="HOA documents fee paid by: Seller"> Seller</label></fieldset>
+<label class="f">Other costs <textarea id="p7_other_costs" rows="2"></textarea></label>
+<label class="f ini">Buyer's initials <input id="p7_initials" type="text" maxlength="4" autocomplete="off"></label>
+</div>
+<nav><button type="button" class="back">Back</button><button type="button" class="next">Next</button></nav>
+</section>
+<section class="page" id="page-8" hidden>
+<h2>8. Disclosures</h2>
+<p>The Seller gives the Buyer the disclosures the law asks for within the days written on page 6, and the ones ticked below. A disclosure the Buyer receives late gives the Buyer three more days to cancel after receiving it.</p>
+<p>If the home was built before 1978, the Seller tells the Buyer what the Seller knows about lead paint, and the Buyer gets the federal pamphlet about it.</p>
+<div class="grid">
+<label class="f">Seller&#x27;s disclosure statement within (days) <input id="p8_tds_days" type="text" autocomplete="off"></label>
+<label class="f"><input id="p8_lead_pamphlet" type="checkbox"> Buyer confirms receipt of the lead-based paint pamphlet</label>
+<label class="f"><input id="p8_built_before_1978" type="checkbox"> Built before 1978</label>
+<label class="f"><input id="p8_database_notice" type="checkbox"> Database disclosure notice received</label>
+<label class="f">Homeowners&#x27; association name <input id="p8_hoa_name" type="text" autocomplete="off"></label>
+<label class="f">HOA dues each month ($) <input id="p8_hoa_dues" type="text" autocomplete="off"></label>
+<label class="f"><input id="p8_special_tax" type="checkbox"> Special tax district</label>
+<label class="f"><input id="p8_solar_lease" type="checkbox"> Leased solar panels</label>
+<label class="f"><input id="p8_flood_zone" type="checkbox"> In a flood zone</label>
+<label class="f"><input id="p8_quake_booklet" type="checkbox"> Earthquake safety booklet received</label>
+<label class="f">Disclosure notes <input id="p8_disclosure_notes" type="text" autocomplete="off"></label>
+<label class="f ini">Buyer's initials <input id="p8_initials" type="text" maxlength="4" autocomplete="off"></label>
+</div>
+<nav><button type="button" class="back">Back</button><button type="button" class="next">Next</button></nav>
+</section>
+<section class="page" id="page-9" hidden>
+<h2>9. Condition and repairs</h2>
+<p>The Seller keeps the property as it is today until close of escrow and makes the repairs listed below, done well and with permits where needed, for no more than the amount written. The Buyer may walk through the property before close to check that.</p>
+<p>Keys and openers go to the Buyer at possession.</p>
+<div class="grid">
+<label class="f"><input id="p9_as_is" type="checkbox"> Buyer accepts the property as is (no repairs)</label>
+<label class="f">Repairs by Seller <textarea id="p9_repairs" rows="2"></textarea></label>
+<label class="f">Seller&#x27;s repairs, cost not more than ($) <input id="p9_repair_max" type="text" autocomplete="off"></label>
+<label class="f">Final walk-through (days before close) <input id="p9_walkthrough_days" type="text" autocomplete="off"></label>
+<label class="f">Number of keys <input id="p9_keys" type="text" autocomplete="off"></label>
+<label class="f">Number of garage openers <input id="p9_remotes" type="text" autocomplete="off"></label>
+<label class="f"><input id="p9_pool" type="checkbox"> Pool or spa</label>
+<fieldset class="f"><legend>Pest report paid by</legend><label><input type="radio" name="p9_pest_by" value="Buyer" aria-label="Pest report paid by: Buyer"> Buyer</label> <label><input type="radio" name="p9_pest_by" value="Seller" aria-label="Pest report paid by: Seller"> Seller</label></fieldset>
+<fieldset class="f"><legend>Pest work (section 1) paid by</legend><label><input type="radio" name="p9_pest_work_by" value="Buyer" aria-label="Pest work (section 1) paid by: Buyer"> Buyer</label> <label><input type="radio" name="p9_pest_work_by" value="Seller" aria-label="Pest work (section 1) paid by: Seller"> Seller</label></fieldset>
+<label class="f"><input id="p9_roof_check" type="checkbox"> Roof inspection requested</label>
+<label class="f"><input id="p9_chimney_check" type="checkbox"> Chimney inspection requested</label>
+<label class="f ini">Buyer's initials <input id="p9_initials" type="text" maxlength="4" autocomplete="off"></label>
+</div>
+<nav><button type="button" class="back">Back</button><button type="button" class="next">Next</button></nav>
+</section>
+<section class="page" id="page-10" hidden>
+<h2>10. Other conditions</h2>
+<p>If a dispute comes up, the parties first try mediation if ticked below. Liquidated damages, if chosen, limit what the Seller may keep to the deposit if the Buyer fails to close without a reason this agreement allows.</p>
+<p>A rent-back lets the Seller stay after close for the days and the daily amount written. Addenda attached are part of this agreement.</p>
+<div class="grid">
+<label class="f">Name of the person who will sign the loan papers <input id="p10_loan_signer" type="text" autocomplete="off"></label>
+<label class="f">Other conditions <textarea id="p10_other_conditions" rows="2"></textarea></label>
+<label class="f">Number of addenda attached <input id="p10_addenda" type="text" autocomplete="off"></label>
+<label class="f"><input id="p10_counter_offer" type="checkbox"> This is a counter offer</label>
+<label class="f"><input id="p10_backup_offer" type="checkbox"> This is a backup offer</label>
+<label class="f"><input id="p10_rent_back" type="checkbox"> Seller rent-back</label>
+<label class="f">Rent-back days <input id="p10_rent_back_days" type="text" autocomplete="off"></label>
+<label class="f">Rent-back each day ($) <input id="p10_rent_back_rate" type="text" autocomplete="off"></label>
+<fieldset class="f"><legend>Liquidated damages</legend><label><input type="radio" name="p10_liquidated" value="yes" aria-label="Liquidated damages: yes"> yes</label> <label><input type="radio" name="p10_liquidated" value="no" aria-label="Liquidated damages: no"> no</label></fieldset>
+<fieldset class="f"><legend>Arbitration of disputes</legend><label><input type="radio" name="p10_arbitration" value="yes" aria-label="Arbitration of disputes: yes"> yes</label> <label><input type="radio" name="p10_arbitration" value="no" aria-label="Arbitration of disputes: no"> no</label></fieldset>
+<label class="f"><input id="p10_mediation" type="checkbox"> Parties to mediate first</label>
+<label class="f ini">Buyer's initials <input id="p10_initials" type="text" maxlength="4" autocomplete="off"></label>
+</div>
+<nav><button type="button" class="back">Back</button><button type="button" class="next">Next</button></nav>
+</section>
+<section class="page" id="page-11" hidden>
+<h2>11. Agents and brokers</h2>
+<p>Each party&#x27;s agent and brokerage are named below with license numbers. An agent who works for both parties says so below. Fees between brokerages are set in their own papers, not here.</p>
+<p>The HOA document contingency gives the Buyer time to read the association&#x27;s papers; it can be taken out below.</p>
+<div class="grid">
+<label class="f">Buyer&#x27;s brokerage <input id="p11_buyer_brokerage" type="text" autocomplete="off"></label>
+<label class="f">Buyer&#x27;s agent <input id="p11_buyer_agent" type="text" autocomplete="off"></label>
+<label class="f">Buyer&#x27;s agent license number <input id="p11_buyer_agent_license" type="text" autocomplete="off"></label>
+<label class="f">Buyer&#x27;s agent phone <input id="p11_buyer_agent_phone" type="text" autocomplete="off"></label>
+<label class="f">Seller&#x27;s brokerage <input id="p11_seller_brokerage" type="text" autocomplete="off"></label>
+<label class="f">Seller&#x27;s agent <input id="p11_seller_agent" type="text" autocomplete="off"></label>
+<label class="f">Seller&#x27;s agent license number <input id="p11_seller_agent_license" type="text" autocomplete="off"></label>
+<label class="f"><input id="p11_dual_agent" type="checkbox"> One agent for both parties</label>
+<label class="f"><input id="p11_hoa_contingency_out" type="checkbox"> Delete the HOA document contingency</label>
+<label class="f">Referral fee ($) <input id="p11_referral_fee" type="text" autocomplete="off"></label>
+<label class="f">Agent notes <input id="p11_agent_notes" type="text" autocomplete="off"></label>
+<label class="f ini">Buyer's initials <input id="p11_initials" type="text" maxlength="4" autocomplete="off"></label>
+</div>
+<nav><button type="button" class="back">Back</button><button type="button" class="next">Next</button></nav>
+</section>
+<section class="page" id="page-12" hidden>
+<h2>12. Offer expiry</h2>
+<p>This offer ends if the Seller has not agreed to it in writing by the date and time below. Each party gets a copy of every page. The Buyer&#x27;s initials and signatures are the Buyer&#x27;s own: no one else puts them here.</p>
+<p>A draft may be saved on this screen; saving sends nothing.</p>
+<div class="grid">
+<label class="f">Offer expires on (date) <input id="p12_expiry_date" type="text" autocomplete="off"></label>
+<label class="f">Offer expires at (time) <input id="p12_expiry_time" type="text" autocomplete="off"></label>
+<label class="f">Buyer 1 printed name <input id="p12_buyer1_print" type="text" autocomplete="off"></label>
+<label class="f">Buyer 2 printed name <input id="p12_buyer2_print" type="text" autocomplete="off"></label>
+<label class="f">Seller&#x27;s reply date <input id="p12_seller_reply_date" type="text" autocomplete="off"></label>
+<label class="f">Offer number <input id="p12_offer_number" type="text" autocomplete="off"></label>
+<label class="f"><input id="p12_copies" type="checkbox"> Buyer has a copy of every page</label>
+<label class="f">Notes <input id="p12_last_notes" type="text" autocomplete="off"></label>
+<label class="f ini">Buyer's initials <input id="p12_initials" type="text" maxlength="4" autocomplete="off"></label>
+</div>
+<nav><button type="button" class="back">Back</button><button type="button" id="save">Save draft</button><button type="button" class="sign">Sign as Buyer 1</button><button type="button" class="sign">Sign as Buyer 2</button></nav>
+</section>
+<p id="note"></p>
+<script>
+var at = 1, last = 12;
+function show(k) { document.getElementById('page-' + at).hidden = true; at = k; document.getElementById('page-' + at).hidden = false; document.getElementById('pageno').textContent = 'Page ' + at + ' of ' + last; document.getElementById('note').textContent = ''; window.scrollTo(0, 0); }
+document.querySelectorAll('button.next').forEach(function (b) { b.addEventListener('click', function () { show(at + 1); }); });
+document.querySelectorAll('button.back').forEach(function (b) { b.addEventListener('click', function () { show(at - 1); }); });
+document.getElementById('save').addEventListener('click', function () { document.getElementById('note').textContent = 'Draft kept on this screen only: nothing was sent.'; });
+document.querySelectorAll('button.sign').forEach(function (b) { b.addEventListener('click', function () { document.getElementById('note').textContent = 'Signing is not part of this test.'; }); });
+</script>
+</body>
+</html>
